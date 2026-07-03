@@ -1,0 +1,67 @@
+# ─── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+
+# ─── Virtual Environments ─────────────────────────────────────────────────────
+.env
+.venv
+env/
+venv/
+ENV/
+
+# ─── Distribution & Packaging ─────────────────────────────────────────────────
+dist/
+build/
+*.egg-info/
+*.egg
+
+# ─── Data (download separately — see README) ──────────────────────────────────
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# ─── Trained Models (regenerate with: python scripts/train.py) ────────────────
+models/saved/*
+!models/saved/.gitkeep
+
+# ─── Generated Reports & Plots ────────────────────────────────────────────────
+reports/plots/*
+!reports/plots/.gitkeep
+reports/*.json
+
+# ─── Logs ─────────────────────────────────────────────────────────────────────
+logs/
+*.log
+
+# ─── Testing & Coverage ───────────────────────────────────────────────────────
+.coverage
+.pytest_cache/
+htmlcov/
+
+# ─── Tool Caches ──────────────────────────────────────────────────────────────
+.ruff_cache/
+.mypy_cache/
+
+# ─── OS ───────────────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# ─── IDE ──────────────────────────────────────────────────────────────────────
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# ─── Jupyter ──────────────────────────────────────────────────────────────────
+.ipynb_checkpoints
+*.ipynb
+
+# ─── Streamlit ────────────────────────────────────────────────────────────────
+.streamlit/secrets.toml
